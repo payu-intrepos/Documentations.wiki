@@ -14,7 +14,7 @@ PayU offers electronic payment services to merchant mobile clients/websites thro
 * Cash on Delivery (Not useful in mobile client) 
 
 Screenshots of PayU mobile solutions:
-* [Android Custom Browser](https://drive.google.com/ahttps://github.com/payu-intrepos/Documentations/wiki/Mobile-Integration/_edit#/payu.in/folderview?id=0B4URmsDLhGXmfjFmbDQ5b2V0bVhjdTZMNExMVHRFMG1PRFFYeUV0LU9nSWU4U0pqaW00OU0&usp=drive_web&ddrp=1#)
+* [Android Custom Browser](https://drive.google.com/a/payu.in/folderview?id=0B4URmsDLhGXmfjFmbDQ5b2V0bVhjdTZMNExMVHRFMG1PRFFYeUV0LU9nSWU4U0pqaW00OU0&usp=drive_web&ddrp=1#)
 * [iOS SDK Downtime](https://drive.google.com/a/payu.in/folderview?id=0B4URmsDLhGXmfmN1bFFIMWxCNHdPR3I3dDNzZDY4WnJLdUIySDRqUi05eENvRS1ZeXZzUWs&usp=drive_web&ddrp=1#)
 * [iOS Custom Browser](https://drive.google.com/a/payu.in/folderview?id=0B4URmsDLhGXmflVTdER3Q2NBTENJdS1KTTVlS0JaOFVvdmR0OHdna0VVZW94RzVTWElGRVk&usp=drive_web&ddrp=1#)
 
