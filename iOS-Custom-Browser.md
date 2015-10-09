@@ -1,4 +1,4 @@
-#  Integrating CB with iOS SDK 
+# 9. Integrating CB with iOS SDK 
 
 *  Download **iOS-CustomBrowserkit** version 4.0 from [here](https://github.com/payu-intrepos/iOS-Custom-Browser.git) .
 
