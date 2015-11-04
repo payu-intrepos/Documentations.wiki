@@ -5,7 +5,7 @@
 
 ```sh
 dependencies{
-    compile 'com.payu.magicretry:magicretry:0.1'
+    compile 'com.payu.magicretry:magicretry:1.0.0'
 }
 ```
 ### 2.  Changes in PaymentsActivity.java
