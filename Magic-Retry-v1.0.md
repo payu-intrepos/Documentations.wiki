@@ -16,6 +16,12 @@ dependencies{
 PaymentsActivity extends AppCompatActivity implements MagicRetryFragment.ActivityCallback
 ```
 
+* Add following field to PaymentsActivity.class
+
+```sh
+MagicRetryFragment  magicRetryFragment;
+```
+
 * Add Following functions in PaymentsActivity class
 
 ```sh
@@ -68,6 +74,11 @@ private void initMagicRetry() {
 ```sh
 // Before setting Webview's setWebViewClient
 	   initMagicRetry();
+
+// change mWebView.setWebViewClient(new PayUWebViewClient(bank)); to:
+
+           mWebView.setWebViewClient(new PayUWebViewClient(bank, magicRetryFragment));
+
 
 // After setting Webview's setWebViewClient
 	   //mWebView is the WebView Object
