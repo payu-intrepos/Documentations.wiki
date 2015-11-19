@@ -1,5 +1,5 @@
 
-## MagicRetry Integration With Custom Browser
+## MagicRetry Integration With Custom Browser (5.2.4+)
 
 ### 1. Add following dependency in build.gradle
 
