@@ -12,8 +12,7 @@
 
 ### Android Custom Browser - Our unique product
 
-* [Sample screenshots of our Android SDK Custom Browser screenshots][scr]
-* [Android-Custom-Browser][a-cb]  (if only CB needs to be integrated)]
+* [Android-Custom-Browser][a-cb]  (if only CB needs to be integrated)
 * [Android-Sample-App-CB-Without-SDK][a-sample-cb]
  
 ### Documentation
