@@ -35,4 +35,7 @@
     <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/Magic-Retry-v1.0" class="wiki-page-link">Magic Retry v1.0</a></strong>
     </li>
+    <li>
+      <strong><a href="/payu-intrepos/Documentations/wiki/Releases" class="wiki-page-link">Mobile Releases</a></strong>
+    </li>
   </ol>
