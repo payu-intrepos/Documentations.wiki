@@ -11,7 +11,7 @@
 
 ### Android Custom Browser and Magic Retry
 
-* [Android-Custom-Browser][a-cb]  (if only CB needs to be integrated)
+* [Android-Custom-Browser][a-cb]
 * [Android-Sample-App-CB-Without-SDK][a-sample-cb]
 * [Android-Magic-Retry][a-mr]
  
