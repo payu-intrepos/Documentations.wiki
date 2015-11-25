@@ -18,7 +18,7 @@
 ### Documentation
 
 * [Core PayU APIs: PayU Integration Document Version 2.5.pdf][api-d]
-* [SDK and CB Documentation: PayU Wiki][sdk-cb-d]
+* [SDK, CB & Magic retry Documentation: PayU Wiki][sdk-cb-d]
 
 
    [a-sdk]: <https://github.com/payu-intrepos/Android-SDK/releases>
