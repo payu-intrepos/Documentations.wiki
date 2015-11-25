@@ -1,19 +1,19 @@
-### Android SDK and Sample App (PG integration)
+### Android SDK and Sample App 
 
 * [Android-SDK][a-sdk]
 * [Android-SDK-Sample-App][a-sample-sdk]
-* [Android-Magic-Retry][a-mr]
 
-### iOS SDK and Sample App (PG integration)
+### iOS SDK and Sample App
 
 * [iOS SDK][ios-sdk]
 * [iOS-SDK-Sample-App][ios-sample]
 * [iOS-App-WebView][ios-web]
 
-### Android Custom Browser - Our unique product
+### Android Custom Browser and Magic Retry
 
 * [Android-Custom-Browser][a-cb]  (if only CB needs to be integrated)
 * [Android-Sample-App-CB-Without-SDK][a-sample-cb]
+* [Android-Magic-Retry][a-mr]
  
 ### Documentation
 
