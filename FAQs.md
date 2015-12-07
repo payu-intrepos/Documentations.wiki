@@ -14,29 +14,55 @@ for PayU APIs.
 #####3 Qes : What are the different card types used in PayU SDK?
 Ans : Below are Debit Cards:
 
+<Table>
+	<th>Card Type</th>
+	<th>Bank Code</th>
 
-Card Type
-Bank Code
-Visa Cards
-VISA
-MasterCard
-MAST
-SBI Maestro
-SMAE
-Other Maestro
-MAES
+	<tr>
+		<td>Visa Cards</td>
+		<td>VISA</td>
+	</tr>
+
+	<tr>
+		<td>MasterCard</td>
+		<td>MAST</td>
+	</tr>
+
+	<tr>
+		<td>SBI Maestro</td>
+		<td>SMAE</td>
+	</tr>
+
+	<tr>
+		<td>Other Maestro</td>
+		<td>MAES</td>
+	</tr>
+	
+</Table>
 
 
 Below are Credit Cards:
 
-Card Type
-Bank Code
-Visa/Master
-CC
-AMEX Cards
-AMEX
-Diners
-DINR
+<Table>
+	<th>Card Type</th>
+	<th>Bank Code</th>
+
+	<tr>
+		<td>Visa/Master</td>
+		<td>CC</td>
+	</tr>
+
+	<tr>
+		<td>AMEX Cardsr</td>
+		<td>AMEX</td>
+	</tr>
+
+	<tr>
+		<td>Diners</td>
+		<td>DINR</td>
+	</tr>
+
+</Table>
 
 #####4 Qes : What are Progaurd rules for SDK or Custom Browser?
 Ans : Following are progaurd rules :
