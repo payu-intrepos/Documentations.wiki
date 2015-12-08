@@ -392,7 +392,6 @@ Set verify button/layout visibility to GONE:
 Ans : pending
 
 
-#####27 Qes : Getting error “Denied By Risk” ?
-Ans : Pending
+
 
  
