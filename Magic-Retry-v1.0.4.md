@@ -77,7 +77,7 @@ private void initMagicRetry() {
 
 // change mWebView.setWebViewClient(new PayUWebViewClient(bank)); to:
 
-           mWebView.setWebViewClient(new PayUWebViewClient(bank, magicRetryFragment));
+           mWebView.setWebViewClient(new PayUWebViewClient(bank, magicRetryFragment,merchantKey));
 
 
 // After setting Webview's setWebViewClient
