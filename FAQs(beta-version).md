@@ -391,7 +391,26 @@ Set verify button/layout visibility to GONE:
 #####26 Qes : While using PayU live credentials in production mode,response is like "not allowed in production mode". 
 Ans : pending
 
+#####27 Qes : Does PayU accepts the following card types :
 
+- Master
+- Visa
+- Maestro(both 19 & 16 Digit)
+- Rupay
+- Amex 
+
+Ans : Yes.
+
+#####28 Qes : What is max character length for card number?
+
+Ans : For Maestro 19, 16 otherwise.
+
+#####29 Qes : What is max character length for CVV?
+Ans :  4 is for Amex card holders, 3 otherwise.
+
+#####30 Qes : How does PayU handle card with more than 16 digit(eg .for 19 digit maestro card, cvv and expiry are not needed;so they should get greyed out/invisible)?
+
+Ans : This thing is handled in Sample App, please refer [PayU Mobile Integration Kit](https://github.com/payu-intrepos/Documentations/wiki/Mobile-Releases) for Sample App.
 
 
  
