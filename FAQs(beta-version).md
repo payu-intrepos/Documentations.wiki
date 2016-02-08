@@ -5,8 +5,7 @@ Ans : Sorry,we do not have any documentation and plugin for Hybrid Application o
 
 
 #####2 Qes : Is there any plugin to integrate PayU SDK for PhoneGap?
-Ans : Yes, PayU provide sample app for Phonegap.But there is no plugin for integrating PayU SDK in your app.If anyone wants to use PayU Payment Gateway for hybrid app, can implement PayU APIs itself.Please refer 
-[https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view](http://)
+Ans : Yes, PayU provide sample app for Phonegap.But there is no plugin for integrating PayU SDK in your app.If anyone wants to use PayU Payment Gateway for hybrid app, can implement PayU APIs itself.Please refer [Integration Document ver2.5 ](https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view)
 for PayU APIs.
 
 
@@ -104,7 +103,7 @@ Ans : Please refer sample app.Please change value of env variable accordingly fo
 Please refer following code :
 
     int env = PayuConstants.PRODUCTION_ENV; //for production
-    int env = PayuConstants.MOBILE_STAGING_ENV; //for testing
+    int env = PayuConstants.STAGING_ENV; //for testing
 
 
 
@@ -119,9 +118,7 @@ Ans : Please refer below code in PayUBaseActivity in sdkui module in sample app 
 
 
 #####7 Qes : What are mandatory parameters for making payment?
-Ans : Please refer page no. 8 in below link :
-
-[https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view](http://)
+Ans : Please refer page no. 8 in [Integration Document ver2.5 ](https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view)
 
 
 
@@ -240,8 +237,7 @@ Post response via this API :
 #####11 Qes : Incorrectly calculated Hash
 Ans : There can be any of below reasons for this error.
 
-1) The hash calculation code at merchant server is not properly implemented. Please refer 
-[https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side](http://)
+1) The hash calculation code at merchant server is not properly implemented. Please refer [Server Side Document](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side)
 for correct implementation of hash calculation.
 
 2) Sending any other hash then Payment hash to PayU. Payment Hash must be sent along with post params to PayU for transaction.
@@ -279,7 +275,7 @@ Ans : Yes, merchant can also generate hash from PayU SDK but its not recommendab
 
 
 #####16 Qes : Is there a tool to test hash generation?
-Ans : Refer Hash generation tool at [https://payuhashgeneration.herokuapp.com/](http://)
+Ans : Refer [Hash generation Tool](https://payuhashgeneration.herokuapp.com/). 
 
 The merchant can check if he is calculating hash correctly by entering the same parameters in above tool and then test the hashes generated with the hashes he is getting from his code.
 
@@ -291,8 +287,7 @@ Ans : When the transaction is a success then the PayU posts the response to the 
 
 
 #####18 Qes : Not redirecting to Surl and Furl ?
-Ans : Refer sample Surl and Furl implementations at below link :
-[https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side](http://)
+Ans : Refer sample Surl and Furl implementations at [Server Side Document](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side)
 
 Surl calls the function :
     
@@ -366,7 +361,7 @@ Ans : PayU page will not get expire however the PayU id generated will get expir
 
 
 #####24 Qes : How to extract the payment failure reason from Android SDK?Is there any API which can provide failure reason for a particular transaction?-
-Ans : There is no API which provide failure reason for a particular transaction.To see reason for transaction failure,use your merchant pannel.
+Ans : There is no API which provide failure reason for a particular transaction.To see reason for transaction failure,use your merchant panel.
 
 
 
