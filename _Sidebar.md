@@ -30,6 +30,9 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/9.-iOS-Custom-Browser" class="wiki-page-link">iOS Custom Browser</a></strong>
     </li>
     <li>
+      <strong><a href="/payu-intrepos/Documentations/wiki/iOS-Webservices" class="wiki-page-link">iOS Webservices Integration</a></strong>
+    </li>
+    <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/Magic-Retry-v1.0.4" class="wiki-page-link">Magic Retry</a></strong>
     </li>
     <li>
