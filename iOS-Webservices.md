@@ -1,4 +1,4 @@
-#  Webservice Integration Doc - iOS
+#  Webservices Integration Doc - iOS
 
 To call any of the below API you need to create an object of class `PayUWebServiceResponse` and call the respective methods, you will get the result in completion handler of the method. If there is any error in the parameters passed by merchant then it will give the error in `errorMessage` string else you will get the parsed object.
 
