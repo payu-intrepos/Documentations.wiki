@@ -27,9 +27,6 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/8.-iOS-SDK-integration" class="wiki-page-link">iOS SDK integration</a></strong>
     </li>
     <li>
-      <strong><a href="/payu-intrepos/Documentations/wiki/8.1-NEW-iOS-Seamless-SDK-integration" class="wiki-page-link">NEW iOS Seamless SDK integration</a></strong>
-    </li>
-    <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/9.-iOS-Custom-Browser" class="wiki-page-link">iOS Custom Browser</a></strong>
     </li>
     <li>
