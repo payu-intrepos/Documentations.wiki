@@ -41,4 +41,7 @@
   <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/FAQs(beta-version)" class="wiki-page-link">FAQs(beta version)</a></strong>
     </li>
+     <li>
+      <strong><a href="/payu-intrepos/Documentations/wiki/Custom-Browser-test-page" class="wiki-page-link">TEST PAGE</a></strong>
+    </li>
   </ol>
