@@ -30,6 +30,6 @@
    [ios-sample]: <https://github.com/payu-intrepos/iOS-SDK-Sample-App/releases>
    [ios-web]: <https://github.com/payu-intrepos/iOS-App-WebView-PG/releases>
    [scr]: <https://drive.google.com/a/payu.in/folderview?id=0B4URmsDLhGXmfjFmbDQ5b2V0bVhjdTZMNExMVHRFMG1PRFFYeUV0LU9nSWU4U0pqaW00OU0&usp=drive_web&ddrp=1#>
-   [api-d]: <https://drive.google.com/open?id=0B-2lbJ9wv91JWTdOODl4c25PWHM>
+   [api-d]: <https://drive.google.com/file/d/0B-ToBwKkXbZuNEdEREtlRnFBWHM/view?usp=sharing>
    [sdk-cb-d]: <https://github.com/payu-intrepos/Documentations/wiki/1.-Getting-Started>
    
