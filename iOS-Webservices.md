@@ -272,7 +272,7 @@ getTransactionInfo:self.paymentParamForPassing withCompletionBlock:^(NSArray *ar
 ### 2.13 Save User Card:
 This API is used for saving a card to the vault. For this API, you need to set following parameter in the payment params as below:
 ```sh
-self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
+ self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.cardName = @"UmangHDFC";
     self.paymentParamForPassing.cardMode = @"CC";
     self.paymentParamForPassing.cardType = @"MAST";
@@ -280,6 +280,8 @@ self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.cardNo = @"5123456789012346";
     self.paymentParamForPassing.expiryMonth = @"11";
     self.paymentParamForPassing.expiryYear = @"2019";
+    self.paymentParamForPassing.duplicateCheck = @"1";// duplicateCheck = 1 means in response you will get duplicate count otherwise not
+
 ```
 To integrate this API call the method saveUserCard as below:
 ```sh
@@ -290,6 +292,7 @@ saveUserCard:self.paymentParamForPassing withCompletionBlock:^(PayUModelStoredCa
       }
       else{
         // objStoredCard is having the newly save card details
+        // objStoredCard.duplicateCardCount gives the number of duplicate card found for that merchant for this card
       }
     }];
 ```
