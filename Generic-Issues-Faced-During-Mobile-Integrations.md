@@ -53,7 +53,7 @@ The formula for generating the PaymentRelatedDetailsForMobileSDK or VASForMobile
 
    Key - **Merchantkey/Testkey**  
    Command - **payment_related_details_for_mobile_sdk**  or **vas_for_mobile_sdk**   
-   Var1 - **default/user_credentials**
+   Var1 - **default/user_credentials**  
    Salt - **MerchantSalt/TestSalt**  
 
 
