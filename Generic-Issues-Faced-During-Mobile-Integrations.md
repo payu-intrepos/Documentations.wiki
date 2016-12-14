@@ -9,6 +9,7 @@ c) Wrong Environment
 
 **Solution** : Please make sure the test key being used if you are hitting the test environment and vice-versa.
 
+ > Note: Please use test card if you are hitting test environment and vice-versa.
 
 ####2. Mandatory Param Hash is missing, [watch the Error Screenshot here](https://drive.google.com/file/d/0B5H1Jbm8ax4eQ09TcTFIQTdCb2s/view?usp=sharing).
 
