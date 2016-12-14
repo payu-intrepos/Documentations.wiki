@@ -121,6 +121,3 @@ Ans : For Maestro 19, 16 otherwise.
 Ans :  4 is for Amex card holders, 3 otherwise.
 
 
-
-#### Question 16 : Is there any documentation and sample app for hybrid application or phonegap?
-Ans : Sorry, As of now, we do not have any documentation and plugin for Hybrid Application or Phonegap but we have the Sample App for the same.Please refer Phonegap [Sample App](https://github.com/guruchetansingh/webportalsampleapp/tree/phonegap/app)
