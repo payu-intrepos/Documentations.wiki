@@ -1,6 +1,6 @@
-##Below are the Generic Errors occur during Integration, please cross-check you have made below configurations:
+** *Below are the Generic Errors occur during Integration, please cross-check you have made below configurations:* **
 
-### 1.Something went wrong:Value<!DOCTYPE of type java.lang.String cannot be converted into json object
+### 1. Something went wrong:Value<!DOCTYPE of type java.lang.String cannot be converted into json object
 [Watch the Error Screenshot here](https://drive.google.com/file/d/0B5H1Jbm8ax4ebGxTbmxLWmNOcHM/view).
 
 This error occurs when merchant uses any of the following incorrectly.    
