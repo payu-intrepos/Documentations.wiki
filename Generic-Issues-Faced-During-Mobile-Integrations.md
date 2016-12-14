@@ -41,7 +41,7 @@ Moreover, you can validate your hashes from our [online tool from here](https://
 
 You need to deploy **surl-furl** pages on your server and you need to send the same surl-furl in post params while making payment request.
 
-After completion of transaction (success/failure), PayU will redirects post the transaction data to your surl-furl.[Please refer Server Side Documentation](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side) for more details.
+After completion of transaction (success/failure), PayU will redirects post the transaction data to your surl-furl. [Please refer Server Side Documentation](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side) for more details.
 
 
 ####5. Invalid Hash 
