@@ -27,7 +27,7 @@ Salt - **Merchant salt/Test salt**
 
 ####3. Incorrectly Calculated Hash Parameter,[watch the Error Screenshot here](https://drive.google.com/drive/folders/0B5H1Jbm8ax4eY0xyZThrQy04Nms)
 
-This error comes when merchant is not calculating the **Payment Hash** correctly or the parameters used in generating the payment hash is different from the parameters being sent to PayU’s Server for Payment Request. 
+This error comes when merchant is not calculating the **Payment Hash** correctly or the parameters used in generating the payment hash are different from the parameters being sent to PayU’s Server for Payment Request. 
 	
 Formula for calculating payment hash :
 **key|txnid|amount|productinfo|firstname|email|udf1|udf2|udf3|udf4|udf5||||||salt**
