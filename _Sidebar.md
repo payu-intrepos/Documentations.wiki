@@ -36,7 +36,7 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/Mobile-Releases" class="wiki-page-link">Mobile Releases</a></strong>
     </li>
   <li>
-      <strong><a href="/payu-intrepos/Documentations/wiki/FAQs(beta-version)" class="wiki-page-link">FAQs(beta version)</a></strong>
+      <strong><a href="/payu-intrepos/Documentations/wiki/FAQs" class="wiki-page-link">FAQs</a></strong>
     </li>
 <li>
 <strong><a href="/payu-intrepos/Documentations/wiki/Generic-Issues-Faced-During-Mobile-Integrations" class="wiki-page-link"> Generic Issues
