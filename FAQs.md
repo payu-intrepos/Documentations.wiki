@@ -13,71 +13,6 @@ Please refer following code :
 #### Question 2 : Why do we need so many hashes?
 Ans : For security purpose, hash is mandatory.Whenever you talk to PayU server you need a hash.For every API there is a separate hash because all API are public.
 
-**For example, verify_payment API :**
-
-This web-service is used to reconcile the transaction with PayU. When we post back the final response to you (merchant), we provide a list of parameters (including the status of the transaction – For example, success, failed etc). On a few occasions, the transaction response is initiated from our end, but it doesn’t reach you due to network issues or user activity (like refreshing the browser etc).
-
-This API is helpful to tackle such cases - where you can execute it to get the status of the transaction.Since you already have the txnID (Order ID generated at your end) value for such cases, you simply 
-need to execute the verify_payment API with the necessary input parameters. The output would return you the transaction status and various other parameters also.Another usage of this API is to provide an additional layer of verification of the transaction (in addition to checksum). You can verify the status and other parameters received in the post response via this API.
-
-Testing url for verify transaction :
-
-    https://mobiletest.payu.in/merchant/postservice?form=2
-
-Production url for verify transaction:
-
-    https://info.payu.in/merchant/postservice.php?form=2
-
-
-You need to  generate hash from your server for verify transaction, logic is as below : 
-
-    sha512(key|command|var1|salt)
-    (eg. hash = sha512(0MQaQP | verify_payment | 123455666677 |13p0PXZk))
-
-Description of verify transaction API’s params :
-
-    key=YOUR KEY
-    command=verify_payment
-    salt= YOUR SALT
-    var1=YOUR TRANSACTION ID
-
-You need to pass generated hash using above logic to post data which is being send to PayU server.
-
-
-Post data you need to send to PayU server:
-
-    key=0MQaQP&hash=e43ede14c88c70e27f47001b4207aefda114e665fe054e1eeeaa7d2c1cda41449d04dae1b63074b13d48098d404dae4b31216214a557d39265d55a45249dba2e&command=verify_payment&var1=123455666677
-
-
-    key=0MQaQP(YOUR KEY)
-    hash=e43ede14c88c70e27f47001b4207aefda114e665fe054e1eeeaa
-     7d2c1cda41449d04dae1b63074b13d48098d404dae4b31216214a55
-    7d39265d55a45249dba2e(generated using sha512(key|command|var1|salt) from your server)
-    command=verify_payment
-    var1=123455666677(YOUR TRANSACTION ID )
-
-Post response via this API :
-
---- if Merchant transaction ID is missing
-
-    array('status' => 0, 'msg' => 'Parameter missing')
-
---- if Merchant transaction ID isn't found
-
-    array('status' => '1', 'msg' => 'Transaction Fetched Successfully', 
-
-    'transaction_details' => array('mihpayid' => 'Not Found', 'status' => 'Not Found'));
-
---- if successfully fetched
-
-    array('status' => '1',
-
-    'msg' => 'Transaction Fetched Successfully',
-
-    'transaction_details' =>array('mihpayid' => Transaction ID,
-
-    );
-
 
 #### Question 3 : What are mandatory parameters for making payment?
 Ans : Please refer page no. 8 in [Integration Document ver2.5 ](https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view)
@@ -189,8 +124,3 @@ Ans :  4 is for Amex card holders, 3 otherwise.
 
 #### Question 16 : Is there any documentation and sample app for hybrid application or phonegap?
 Ans : Sorry, As of now, we do not have any documentation and plugin for Hybrid Application or Phonegap but we have the Sample App for the same.Please refer Phonegap [Sample App](https://github.com/guruchetansingh/webportalsampleapp/tree/phonegap/app)
-
-#### Question 17  : Is there any plugin to integrate PayU SDK for PhoneGap?
-Ans : Yes, PayU provide sample app for Phonegap.But there is no plugin for integrating PayU SDK in your app.If anyone wants to use PayU Payment Gateway for hybrid app, can implement PayU APIs itself.Please refer [Integration Document ver2.5 ](https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view)
-for PayU APIs.
-
