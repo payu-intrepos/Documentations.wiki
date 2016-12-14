@@ -38,4 +38,7 @@
   <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/FAQs(beta-version)" class="wiki-page-link">FAQs(beta version)</a></strong>
     </li>
+<li>
+<strong><a href="/payu-intrepos/Documentations/wiki/Generic-Issues-Faced-During-Mobile-Integrations" class="wiki-page-link"> Generic Issues
+</li>
   </ol>
