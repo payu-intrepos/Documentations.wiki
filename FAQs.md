@@ -16,6 +16,8 @@ Ans : For security purpose, hash is mandatory.Whenever you talk to PayU server y
 #### Question 3 : Do we need to calculate Reverse Hash?
 Ans : It is MANDATORY to calculate reverse hash on your surl/furl to validate a transaction at your end. Otherwise, the transaction maybe hacked or tempered with.
 
+For more info, please refer [Server Side Document](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side) for more details.
+
 #### Question 4 : What are mandatory parameters for making payment?
 Ans : Please refer page no. 8 in [Integration Document ver2.5 ](https://drive.google.com/a/payu.in/file/d/0B-2lbJ9wv91JWTdOODl4c25PWHM/view)
 
