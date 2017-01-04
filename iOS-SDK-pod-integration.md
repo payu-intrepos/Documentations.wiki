@@ -27,6 +27,7 @@ It will open an Editor, in Editor type :
           use_frameworks!  
           target 'TestCocoaProject'  do
           pod 'PayUIndia-PG-SDK', '~> 3.8'
+
           end     
 
 
