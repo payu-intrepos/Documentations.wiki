@@ -12,7 +12,7 @@ and all done.
 
 * Go inside the directory and give the location 
 
-          e.g.  ls  ->  cd Desktop/TestCocoaProject
+          e.g.  ls  ->  cd Desktop/YourProjectName
 
 
 * Now we are going to make an actual pod file
@@ -25,7 +25,7 @@ It will open an Editor, in Editor type :
 
           platform :ios, '8.0'
           use_frameworks!  
-          target 'TestCocoaProject'  do
+          target 'YourProjectName'  do
           pod 'PayUIndia-PG-SDK', '~> 3.8'
 
           end     
