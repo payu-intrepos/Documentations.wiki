@@ -20,6 +20,10 @@
 * [Core PayU APIs: PayU Integration Document Version 2.5.pdf][api-d]
 * [SDK, CB & Magic retry Documentation: PayU Wiki][sdk-cb-d]
 
+### YouTube Channel
+
+* [Android](https://www.youtube.com/channel/UC3JyjFVsvSRd3MgnV-qhuBA)
+
 
    [a-sdk]: <https://github.com/payu-intrepos/Android-SDK/releases>
    [a-sample-sdk]: <https://github.com/payu-intrepos/Android-SDK-Sample-App/releases/>
