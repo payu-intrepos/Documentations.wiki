@@ -25,6 +25,7 @@ ReviewOrderBundle reviewOrderBundle = new ReviewOrderBundle();
 ```
 
 Add payment details to bundle in form of key value pair
+
 e.g.
 ```sh
 reviewOrderBundle.addOrderDetails("Amount","10.00");
