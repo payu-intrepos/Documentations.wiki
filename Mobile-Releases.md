@@ -9,11 +9,10 @@
 * [iOS-SDK-Sample-App][ios-sample]
 * [iOS-App-WebView][ios-web]
 
-### Android Custom Browser and Magic Retry
+### Android Custom Browser
 
 * [Android-Custom-Browser][a-cb]
 * [Android-Sample-App-CB-Without-SDK][a-sample-cb]
-* [Android-Magic-Retry][a-mr]
  
 ### Documentation
 
