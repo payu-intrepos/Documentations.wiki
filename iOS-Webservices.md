@@ -18,8 +18,10 @@ To integrate this API call the method `getPayUPaymentRelatedDetailForMobileSDK` 
     }
     }];
 
-    Note: paymentRelatedDetails.availablePaymentOptionsArray gives you all the available payment options for you.
-
+Note:
+1. paymentRelatedDetails.availablePaymentOptionsArray gives you all the available payment options for you.
+2. paymentRelatedDetails.oneTapStoredCardArray, paymentRelatedDetails.storedCardArray, paymentRelatedDetails.netBankingArray, paymentRelatedDetails.cashCardArray, paymentRelatedDetails.EMIArray, paymentRelatedDetails.NoCostEMIArray gives available OneTapCard,StoredCard, NetBanking, CashCard, EMI and NoCostEMI
+ 
 ### 2.2 VAS
 This API is used to get the list of down NetBanking and down cardbin
 
