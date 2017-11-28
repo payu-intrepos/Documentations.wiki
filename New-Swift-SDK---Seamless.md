@@ -40,26 +40,29 @@ if you want to save some card for specific user, then
 
  to call fetchPayUPaymentOptions API, set below hash 
 
-    self.paymentParams.hashes.paymentRelatedDetailsHash =             “b4acc0c8ffeeaa9df5864c30b4830560a9eb3ee59e2e4963960ab7ac144d46c4e8cb25f3e5cc1e746f803fd7d6f93b053368bbeb9e6b152edef8c5cbf35595e4” 
+    self.paymentParams.hashes.paymentRelatedDetailsHash =“b4acc0c8ffeeaa9df5864c30b4830560a9eb3ee59e2e4963960ab7ac144d46c4e8cb25f3e5cc1e746f803fd7d6f93b053368bbeb9e6b152edef8c5cbf35595e4” 
  
  to delete saved card, set below hash 
+
     self.paymentParams.hashes.deleteUserCardHash = “eb27383c17a57ce730261a351bd044fef763687b1fdb07626e363f147105adb664442467a30443f4518bcd51dbc687b6363a92a2e6f23ee6d5acdf8a0229f918” 
  
  set below hash if you have some offer  
+
     self.paymentParams.hashes.offerHash  = “85eba4048b0c10e403338a29a13733db259f6d31f4cadc141c6282f7a1a2da3b9e60c260a3eeba60d937ad7a4276ee73836bf5fb02912f999e8b24d358023acd” 
  
  
  For calling getVASStatus  API set below hash, 
+
     self.paymentParams.hashes.VASForMobileSDKHash = “a9153e030149651114be4aa1228bef557ebd9d48ff862c39851dce31acea14b351114911a5ab6d0cc972961b0a4946e6aa4b2842465ee3f65f0b249d0f6d0ad9” 
  
  
-  for making a payment, set payment hash         
+  for making a payment, set payment hash  
+       
     self.paymentParams.hashes.paymentHash = “e2490bb3228d84ced094d2266e65d6df75eba9b86f22d49f09e4fbdf8accf8241969fd140cba68d0960bb0fc205f1fbb18a825c020005c781c81adcae6fbcaee” 
 
 **fetchPayUPaymentOptions API :** This API gives you all the available payment options for your account while you signed up with PayU : 
 so, to call this API, just make an object for it & in closure block, you will get available details in array for your account: 
  
-
     let webService = PayUWebService() 
     webService.fetchPayUPaymentOptions(paymentParamsToFetchPaymentOptions: self.paymentParams) { (array, error) in 
     } 
