@@ -65,7 +65,7 @@ if you want to save some card for specific user, then
        
     self.paymentParams.hashes.paymentHash = “e2490bb3228d84ced094d2266e65d6df75eba9b86f22d49f09e4fbdf8accf8241969fd140cba68d0960bb0fc205f1fbb18a825c020005c781c81adcae6fbcaee” 
 
-**fetchPayUPaymentOptions API :** This API gives you all the available payment options for your account while you signed up with PayU : 
+**A).fetchPayUPaymentOptions API :** This API gives you all the available payment options for your account while you signed up with PayU : 
 so, to call this API, just make an object for it & in closure block, you will get available details in array for your account: 
  
     let webService = PayUWebService() 
@@ -85,7 +85,7 @@ Forced payment options : It gives you all those options which you can opt later 
  array.forcedPaymentOptions 
 
 
-**getVASStatus  API**
+**B).getVASStatus  API**
 
 This API gives the status in case if some bank is down, e.g. 
  
@@ -94,7 +94,7 @@ This API gives the status in case if some bank is down, e.g.
 
     }  
 
-**getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this
+**C)getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this
   
     paymentParams.offerKey = “myOffer123” 
  
@@ -105,7 +105,7 @@ This API gives the status in case if some bank is down, e.g.
     }
 
 
-**deleteSavedCard API:** 
+**D).deleteSavedCard API:** 
 
 Call this API to delete the saved cards 
  
@@ -116,7 +116,7 @@ Call this API to delete the saved cards
 Making payment through SDK: 
  
  
-**Pay through Credit/Debit Card:**
+**1).Pay through Credit/Debit Card:**
  
  // set required params for paying through card 
 
@@ -139,7 +139,7 @@ Making payment through SDK:
 
 
 
-**Pay through NetBanking:**
+**2).Pay through NetBanking:**
 
 // set required bank code for paying through netBanking 
 
@@ -152,7 +152,7 @@ Making payment through SDK:
  
     } 
 
-**Pay through Saved Cards :**  
+**3).Pay through Saved Cards :**  
    
 // to pay through saved card just set cardToken 
   
@@ -167,7 +167,7 @@ Making payment through SDK:
     // open the request on web view for any bank 
     } 
 
-**Pay through Cash Cards:** 
+**4).Pay through Cash Cards:** 
  
 // set required bank code for paying through netBanking 
 
@@ -182,7 +182,7 @@ Making payment through SDK:
 
 
 
-**Pay through EMI**
+**5).Pay through EMI**
  
 // set required params for paying through EMI 
 
@@ -201,7 +201,7 @@ Making payment through SDK:
  
     } 
 
-**Pay through PayU money :** 
+**6).Pay through PayU money :** 
 
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_PAYU_MONEY) {         (request, error) in 
  
