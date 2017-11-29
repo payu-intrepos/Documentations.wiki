@@ -177,7 +177,7 @@ Making payment through SDK:
     {
         
         let strBrd = UIStoryboard(name: "Main", bundle: nil)
-        let webViewVC = strBrd.instantiateViewController(withIdentifier: "YourwebViewController") as! webViewController
+        let webViewVC = strBrd.instantiateViewController(withIdentifier: "yourWebViewController") as! yourWebViewController
         
         // req here is property created in yourWebViewController
         webViewVC.req = request
