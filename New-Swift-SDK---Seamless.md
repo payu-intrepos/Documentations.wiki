@@ -40,6 +40,9 @@ if you want to save some card for specific user, then
  
     paymentParams.userCredentials = “gtKFFx:ashish.25@mailinator.com" 
 
+
+**Hash Generation** : For every transaction request you make to PayU server requires a hash generated from your own server, [refer this link from here.](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side)
+
  to call fetchPayUPaymentOptions API, set below hash 
 
     self.paymentParams.hashes.paymentRelatedDetailsHash =“b4acc0c8ffeeaa9df5864c30b4830560a9eb3ee59e2e4963960ab7ac144d46c4e8cb25f3e5cc1e746f803fd7d6f93b053368bbeb9e6b152edef8c5cbf35595e4” 
