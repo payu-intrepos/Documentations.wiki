@@ -205,7 +205,7 @@ Making payment through SDK:
  
     } 
 
-**3).Pay through Saved Cards :**  
+**3).Pay through Saved Cards & one tap card:**  
    
 // to pay through saved card just set cardToken 
   
