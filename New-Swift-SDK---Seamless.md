@@ -103,7 +103,8 @@ This API gives the status in case if some bank is down, e.g.
     // if error is nil, the status will give you message if some bank is down 
     if (error == "")
     {
-    print(array.availablePaymentOptions)
+    // status will have the info about whether a card is down or not
+    print(status)
     }
     else
     {
@@ -112,7 +113,7 @@ This API gives the status in case if some bank is down, e.g.
 
     }  
 
-**C)getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this
+**C).getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this
   
     paymentParams.offerKey = “myOffer123” 
  
@@ -122,7 +123,8 @@ This API gives the status in case if some bank is down, e.g.
     // offerStatus gives you what offer is available against any bank 
     if (error == "")
     {
-    print(array.availablePaymentOptions)
+    // offer status will have the info about your particular offer running
+    print(offerStatus)
     }
     else
     {
@@ -138,7 +140,8 @@ Call this API to delete the saved cards
     webService.deleteSavedCard(paymentParamsForDeletingSavedCard: paymentParams) { (status, error) in
     if (error == "")
     {
-    print(array.availablePaymentOptions)
+    // the status tells you about a particular card being deleted
+    print(status)
     }
     else
     {
