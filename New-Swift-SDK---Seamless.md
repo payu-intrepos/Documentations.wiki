@@ -151,7 +151,10 @@ Call this API to delete the saved cards
     } 
 
 Making payment through SDK: 
- 
+
+// Create an object of PayUCreateRequest() class & then call method below: 
+
+    let createRequest = PayUCreateRequest() 
  
 **1).Pay through Credit/Debit Card:**
  
@@ -165,9 +168,7 @@ Making payment through SDK:
     // if you want to save a card then pass below 
 
     paymentParams.storeCardName = “SaveThisCard”         
-   // Create an object of PayUCreateRequest() class & then call method below: 
-
-    let createRequest = PayUCreateRequest() 
+   
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_CCDC) { (request,     error) in 
  
     // if error is empty then all set to go forward 
