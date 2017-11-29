@@ -6,7 +6,7 @@ Initial set up
 
 3).Go to General tab -> Embedded Binaries & add PayU_CoreSDK_Swift.Framework    
 
-**Calling APIs for invoking SDK **
+**Calling APIs for invoking SDK**
 
      import PayU_coreSDK_Swift 
 
@@ -32,10 +32,12 @@ Now, set paymentParams as below :
     paymentParams.udf5 = "u5" 
 
 
-   offer key if some offer is enabled 
+   pass offer key if some offer is enabled for your account
+
     paymentParams.offerKey = "yourOfferKey" 
  
-if you want to save some card for specific user, then 
+if you want to save some card for specific user, then
+ 
     paymentParams.userCredentials = “gtKFFx:ashish.25@mailinator.com" 
 
  to call fetchPayUPaymentOptions API, set below hash 
@@ -89,7 +91,8 @@ This API gives the status in case if some bank is down, e.g.
 
     }  
 
-**getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this  
+**getOfferStatus API:** This offer gives you the status of what offer is available for your offer key, you need to pass offer key in post params for this
+  
     paymentParams.offerKey = “myOffer123” 
  
     webService.getOfferStatus(paymentParamsForOfferAPI: paymentParams) {  
@@ -122,7 +125,7 @@ Making payment through SDK:
     // if you want to save a card then pass below 
 
     paymentParams.storeCardName = “SaveThisCard”         
-    Create an object of PayUCreateRequest() class & then call method below: 
+   // Create an object of PayUCreateRequest() class & then call method below: 
 
     let createRequest = PayUCreateRequest() 
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_CCDC) { (request,     error) in 
