@@ -101,6 +101,14 @@ This API gives the status in case if some bank is down, e.g.
  
     webService.getVASStatus(bankCodeOrCardBin: AXIB) { (status, error) in 
     // if error is nil, the status will give you message if some bank is down 
+    if (error == "")
+    {
+    print(array.availablePaymentOptions)
+    }
+    else
+    {
+    print (error)
+    } 
 
     }  
 
@@ -112,6 +120,14 @@ This API gives the status in case if some bank is down, e.g.
     (offerStatus, error) in 
  
     // offerStatus gives you what offer is available against any bank 
+    if (error == "")
+    {
+    print(array.availablePaymentOptions)
+    }
+    else
+    {
+    print (error)
+    } 
     }
 
 
@@ -119,7 +135,15 @@ This API gives the status in case if some bank is down, e.g.
 
 Call this API to delete the saved cards 
  
-    webService.deleteSavedCard(paymentParamsForDeletingSavedCard: paymentParams) { (status, error) in 
+    webService.deleteSavedCard(paymentParamsForDeletingSavedCard: paymentParams) { (status, error) in
+    if (error == "")
+    {
+    print(array.availablePaymentOptions)
+    }
+    else
+    {
+    print (error)
+    }  
        
     } 
 
