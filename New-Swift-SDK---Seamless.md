@@ -173,6 +173,21 @@ Making payment through SDK:
  
     // if error is empty then all set to go forward 
     // open the request on web view for any bank  
+    if (error == "")
+    {
+        
+        let strBrd = UIStoryboard(name: "Main", bundle: nil)
+        let webViewVC = strBrd.instantiateViewController(withIdentifier: "YourwebViewController") as! webViewController
+        
+        // req here is property created in yourWebViewController
+        webViewVC.req = request
+        self.navigationController?.pushViewController(webViewVC, animated: true)
+        
+      }
+     else
+      {
+        print(error)
+      }
     } 
 
 
