@@ -69,7 +69,17 @@ if you want to save some card for specific user, then
 so, to call this API, just make an object for it & in closure block, you will get available details in array for your account: 
  
     let webService = PayUWebService() 
-    webService.fetchPayUPaymentOptions(paymentParamsToFetchPaymentOptions: self.paymentParams) { (array, error) in 
+    webService.fetchPayUPaymentOptions(paymentParamsToFetchPaymentOptions: self.paymentParams) { (array, error) in
+
+   
+    if (error == "")
+    {
+    print(array.availablePaymentOptions)
+    }
+    else
+    {
+    print (error)
+    } 
     } 
  
 Below are the data you will get while calling this API, 
