@@ -98,7 +98,9 @@ Forced payment options : It gives you all those options which you can opt later 
 **B).getVASStatus  API**
 
 This API gives the status in case if some bank is down, e.g. 
- 
+
+    webService.callVAS(paymentParamsforVas: self.paymentParams)
+
     webService.getVASStatus(bankCodeOrCardBin: AXIB) { (status, error) in 
     // if error is nil, the status will give you message if some bank is down 
     if (error == "")
