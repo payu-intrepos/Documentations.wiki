@@ -156,7 +156,9 @@ Call this API to delete the saved cards
 **E).getCardDetails API:** 
 
 Call this API to get card Details
- 
+    // Pass some card bin to payment params
+
+    params.cardBin = "512345"
     webService.getCardTypeDetails(cardBin: params) { (cardDetails, error) in
 
     if (error == "")
@@ -279,6 +281,27 @@ Making payment through SDK:
 **6).Pay through PayU money :** 
 
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_PAYU_MONEY) {         (request, error) in 
+ 
+    // if error is empty then all set to go forward 
+    // open the request on web view for any bank 
+ 
+    } 
+
+**6).Pay through Sodexo :** 
+
+    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_SODEXO) {         (request, error) in 
+ 
+    // if error is empty then all set to go forward 
+    // open the request on web view for any bank 
+ 
+    } 
+
+
+
+**7).Pay through UPI :** 
+     // pass VPA to payment params to pay through UPI
+     paymentParam.vpa = "yourVPA@someBank"
+    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {         (request, error) in 
  
     // if error is empty then all set to go forward 
     // open the request on web view for any bank 
