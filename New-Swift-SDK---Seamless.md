@@ -1,6 +1,6 @@
 ### Initial set up 
 
-1).Drag & drop PayU_coreSDK_Swift.framework into your project [from here.](https://github.com/payu-intrepos/iOS-SDK-Swift/releases/tag/v1.0)
+1).Drag & drop PayU_coreSDK_Swift.framework into your project [from here.](https://github.com/payu-intrepos/iOS-SDK-Swift/releases)
 
 2).Go to project settings, Build phases -> link Binaries with Libraries & make sure PayU_CoreSDK_Swift.framework is added (add in another case) 
 
