@@ -152,6 +152,26 @@ Call this API to delete the saved cards
        
     } 
 
+
+**E).getCardDetails API:** 
+
+Call this API to get card Details
+ 
+    webService.getCardTypeDetails(cardBin: params) { (cardDetails, error) in
+
+    if (error == "")
+    {
+    // the cardDetails tells you about a particular card details in Dictionary format
+    print(cardDetails)
+    }
+    else
+    {
+    print (error)
+    }  
+       
+    } 
+
+
 Making payment through SDK: 
 
 // Create an object of PayUCreateRequest() class & then call method below: 
