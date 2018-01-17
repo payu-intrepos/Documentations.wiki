@@ -287,7 +287,7 @@ Making payment through SDK:
  
     } 
 
-**6).Pay through Sodexo :** 
+**7).Pay through Sodexo :** 
 
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_SODEXO) {         (request, error) in 
  
@@ -298,7 +298,7 @@ Making payment through SDK:
 
 
 
-**7).Pay through UPI :** 
+**8).Pay through UPI :** 
      // pass VPA to payment params to pay through UPI
      paymentParam.vpa = "yourVPA@someBank"
     createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {         (request, error) in 
