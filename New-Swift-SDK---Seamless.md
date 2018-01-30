@@ -307,3 +307,13 @@ Making payment through SDK:
     // open the request on web view for any bank 
  
     } 
+
+
+
+
+
+<b>Releasing to App </b>
+
+Please go to the doc [from here.](https://github.com/citruspay/citruspay-ios-sdk/wiki/6.-Releasing-to-Apple)
+
+
