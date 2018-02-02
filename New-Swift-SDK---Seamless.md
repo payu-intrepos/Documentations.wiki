@@ -296,12 +296,21 @@ Making payment through SDK:
  
     } 
 
+**Sodexo Saved Card :** 
 
+
+<b> sodexo_sourceId </b>
+This parameter represents saved Sodexo card token. When consumer lands on Sodexo’s platform and if he saves his card details, then card token gets generated and same is returned back to merchant against response parameter **field1 **
+
+
+Merchant is supposed to map this card token against relevant consumer profile if received in the payment response of PayU against field1 and pass to PayU in next payment request.  
+
+    paymentParams.sodexo_sourceId = "src_9312b472-d530-4f18-b091-4d8a0dfd071a"
 
 **8).Pay through UPI :** 
-     // pass VPA to payment params to pay through UPI
-     paymentParam.vpa = "yourVPA@someBank"
-    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {         (request, error) in 
+    // pass VPA to payment params to pay through UPI
+    paymentParam.vpa = "yourVPA@someBank"
+    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {             (request, error) in 
  
     // if error is empty then all set to go forward 
     // open the request on web view for any bank 
