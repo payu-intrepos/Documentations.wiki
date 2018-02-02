@@ -308,9 +308,10 @@ Merchant is supposed to map this card token against relevant consumer profile if
     paymentParams.sodexo_sourceId = "src_9312b472-d530-4f18-b091-4d8a0dfd071a"
 
 **8).Pay through UPI :** 
+
     // pass VPA to payment params to pay through UPI
     paymentParam.vpa = "yourVPA@someBank"
-    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {             (request, error) in 
+    createRequest.createRequest(withPaymentParam: paymentParams, forPaymentType: PAYMENT_PG_UPI) {                 (request, error) in 
  
     // if error is empty then all set to go forward 
     // open the request on web view for any bank 
