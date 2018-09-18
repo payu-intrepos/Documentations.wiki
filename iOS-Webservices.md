@@ -83,7 +83,7 @@ Set the cardnumber in paymentParamForPassing object as below:
     self.paymentParamForPassing.cardNumber = @”5123456789012346”;
 
 After setting cardNumber  call the method getOfferDetails by passing second parameter as PAYMENT_PG_CCDC as below:
-```sh
+```
 [webServiceResponse
 getOfferDetails:self.paymentParamForPassing forPaymentType:PAYMENT_PG_CCDC withCompletionBlock:^(PayUModelOfferDetails *offerDetails, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -101,12 +101,12 @@ If merchant want to check offer for one particular storedcard then set the cardt
     self.paymentParamForPassing.cardToken = @”643567vbhbvgh5678gvv77b”;
 
 If merchant want to check offer for all storedcard then set cardToken as empty or nil:
-```sh
+```
     self.paymentParamForPassing.cardToken = nil;
 ```
 Note: For StoredCard/OneTapCard, you must set userCredentials inside your payment params
 After setting cardToken call the method getOfferDetails by passing second parameter as PAYMENT_PG_STOREDCARD as below:
-```sh
+```
 [webServiceResponse
 getOfferDetails:self.paymentParamForPassing forPaymentType:PAYMENT_PG_STOREDCARD withCompletionBlock:^(PayUModelOfferDetails *offerDetails, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -119,15 +119,15 @@ getOfferDetails:self.paymentParamForPassing forPaymentType:PAYMENT_PG_STOREDCARD
 ```
 ##### 2.5.3 For NetBanking:
 In case merchants want to know whether any particular Net Banking is eligible for offer then set the bankcode as below:
-```sh
+```
     self.paymentParamForPassing.bankCode = @”AXIB”;
 ```
 In case Merchant wants to know the list of net bankings which are eligible for any particular Offer then set bankCode as nil or empty as below:
-```sh
+```
     self.paymentParamForPassing.bankCode = nil;
 ```
 After setting bankcode call the method getOfferDetails by passing second parameter as PAYMENT_PG_NET_BANKING as below:
-```sh
+```
 [webServiceResponse
 getOfferDetails:self.paymentParamForPassing forPaymentType:PAYMENT_PG_NET_BANKING withCompletionBlock:^(PayUModelOfferDetails *offerDetails, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -141,11 +141,11 @@ getOfferDetails:self.paymentParamForPassing forPaymentType:PAYMENT_PG_NET_BANKIN
 
 ### 2.6 GetEMIAmountAccordingToInterest:
 This API is helpful in getting details of all the available EMI’s. For this API, you need to set amount in the payment params as below:
-```sh
+```
     self.paymentParamForPassing.amount = @"100";
 ```
 To integrate this API call the method getEMIAmountAccordingToInterest as below
-```sh
+```
 [webServiceResponse
 getEMIAmountAccordingToInterest:self.paymentParamForPassing withCompletionBlock:^(NSDictionary *dictEMIDetails, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -158,11 +158,11 @@ getEMIAmountAccordingToInterest:self.paymentParamForPassing withCompletionBlock:
 ```
 ### 2.7 Get User Cards:
 This API is helpful in getting all the Stored Card for particular user. For this API, you need to set userCredentials in the payment params as below:
-```sh
+```
     self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
 ```
 To integrate this API call the method getUserCards as below
-```sh
+```
 [webServiceResponse
 getUserCards:self.paymentParamForPassing withCompletionBlock:^(NSDictionary *dictStoredCard, NSString *errorMessage, id extraParam){
       if (errorMessage) {
@@ -177,12 +177,12 @@ getUserCards:self.paymentParamForPassing withCompletionBlock:^(NSDictionary *dic
 This web-service is used to reconcile the transaction with PayU. When we post back the final response to you (merchant), we provide a list of parameters (including the status of the transaction – For example, success, failed etc). On a few occasions, the transaction response is initiated from our end, but it doesn’t reach you due to network issues or user activity (like refreshing the browser etc).
 We strongly recommend that this API is used to reconcile with PayU’s database once you receive the response. This will protect you from any tampering by the user and help in ensuring safe and secure transaction experience.
 For this API, you need to set transactionID inside your payment params as below:
-```sh
+```
     self.paymentParamForPassing.transactionID = @"tnxID1|txnID2|txnID3";
 ```
 Multiple txnID can be sent by using pipe Symbol(|) as seprator. 
 To integrate this API call the method verifyPayment as below
-```sh
+```
 [webServiceResponse
 verifyPayment:self.paymentParamForPassing withCompletionBlock:^(NSDictionary *dictVerifyPayment, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -195,7 +195,7 @@ verifyPayment:self.paymentParamForPassing withCompletionBlock:^(NSDictionary *di
 ```
 ### 2.9 Edit User Card:
 This API is used to edit the details of an existing stored card in the vault. Only Card Name and Name on card can be edited. For this API, you need to set following parameter in the payment params as below:
-```sh
+```
 self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.cardToken = @"745d72e2fd9b7e88824fef4e7ed7dac1f";
     self.paymentParamForPassing.cardName = @"UmangHDFC";
@@ -207,7 +207,7 @@ self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.expiryYear = @"2019";
 ```
 To integrate this API call the method editUserCard as below
-```sh
+```
 [webServiceResponse
 editUserCard:self.paymentParamForPassing withCompletionBlock:^(PayUModelStoredCard *objStoredCard, NSString *errorMessage, id extraParam){
       if (errorMessage) {
@@ -220,12 +220,12 @@ editUserCard:self.paymentParamForPassing withCompletionBlock:^(PayUModelStoredCa
 ```
 ### 2.10 Delete One Tap Token:
 This API is helpful in deleting one tap token for a given user card. For this API, you need to set userCredential and cardToken in the payment params as below:
-```sh
+```
     self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.cardToken = @"745d72e2fd9b7e88824fef4e7ed7dac1f";
 ```
 To integrate this API call the method deleteOneTapToken as below
-```sh
+```
 [webServiceResponse
 deleteOneTapToken:self.paymentParamForPassing withCompletionBlock:^(NSString *deleteOneTapTokenMsg ,NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -238,11 +238,11 @@ deleteOneTapToken:self.paymentParamForPassing withCompletionBlock:^(NSString *de
 ```
 ### 2.11 Check Is Domestic:
 This API is used to detect whether a particular bin number is international or domestic. It is also useful to determine the card’s issuing bank, the card type brand – i.e, Visa, Master etc and also the Card Category – i.e. Credit/Debit etc. Bin number is the first 6 digits of a Credit/Debit card. For this API, you need to set cardNumber in the payment params as below:
-```sh
+```
 self.paymentParamForPassing.cardNumber = @"512345";
 ```
 To integrate this API call the method checkIsDomestic as below
-```sh
+```
 [webServiceResponse
 checkIsDomestic:self.paymentParamForPassing withCompletionBlock:^(PayUModelCheckIsDomestic *checkIsDomestic, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -255,12 +255,12 @@ checkIsDomestic:self.paymentParamForPassing withCompletionBlock:^(PayUModelCheck
 ```
 ### 2.12 Get Transaction Info:
 This API is used to extract the transaction details between two given time periods. The API takes the input as two dates along with time (initial and final), between which the transaction details are needed. The output would consist of the status of the API (success or failed) and all the transaction details in an array format. For this API, you need to set startTime and endTime in the payment params as below:
-```sh
+```
 self.paymentParamForPassing.startTime = @"2014-01-12 16:00:00";
 self.paymentParamForPassing.endTime = @"2014-01-12 16:00:50";
 ```
 To integrate this API call the method getTransactionInfo as below
-```sh
+```
 [webServiceResponse
 getTransactionInfo:self.paymentParamForPassing withCompletionBlock:^(NSArray *arrOfGetTxnInfo, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
@@ -273,7 +273,7 @@ getTransactionInfo:self.paymentParamForPassing withCompletionBlock:^(NSArray *ar
 ```
 ### 2.13 Save User Card:
 This API is used for saving a card to the vault. For this API, you need to set following parameter in the payment params as below:
-```sh
+```
  self.paymentParamForPassing.userCredentials = @"gtKFFx:UmangArya";
     self.paymentParamForPassing.cardName = @"UmangHDFC";
     self.paymentParamForPassing.cardMode = @"CC";
@@ -286,7 +286,7 @@ This API is used for saving a card to the vault. For this API, you need to set f
 
 ```
 To integrate this API call the method saveUserCard as below:
-```sh
+```
 [webServiceResponse
 saveUserCard:self.paymentParamForPassing withCompletionBlock:^(PayUModelStoredCard *objStoredCard, NSString *errorMessage, id extraParam) {
       if (errorMessage) {
