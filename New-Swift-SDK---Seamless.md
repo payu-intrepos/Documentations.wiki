@@ -324,6 +324,6 @@ Merchant is supposed to map this card token against relevant consumer profile if
 
 <b>Releasing to App </b>
 
-Please go to the doc [from here.](https://github.com/citruspay/citruspay-ios-sdk/wiki/6.-Releasing-to-Apple)
+Please go to the doc [from here.](https://github.com/payu-intrepos/PayUMoney-IOS-SDK/wiki/Releasing-to-Apple)
 
 
