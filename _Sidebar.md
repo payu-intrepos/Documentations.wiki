@@ -27,6 +27,9 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/PayU-SamsungPay-SDK-Integration" class="wiki-page-link">Android Samsung Pay SDK integration</a></strong>
     </li>
     <li>
+      <strong><a href="/payu-intrepos/Documentations/wiki/PayU-PhonePe-Intent-SDK-Integration" class="wiki-page-link">Android PhonePe Intent SDK integration</a></strong>
+    </li>
+    <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/8.-iOS-SDK-integration" class="wiki-page-link">iOS SDK integration</a></strong>
     </li>
     <li>
