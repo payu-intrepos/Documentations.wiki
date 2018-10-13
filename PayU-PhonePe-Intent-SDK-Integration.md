@@ -14,18 +14,18 @@ allprojects {
     }
 }
 ```
-**Download [latest Android PhonePe](https://github.com/payu-intrepos/payu-phonepe-intent/releases)**
 
 #### Integration:  
 ---
 
 ##### 1. Import gradle in your project or download the [phonepe-intent-release.aar](https://github.com/payu-intrepos/payu-phonepe-intent/releases) file from github. 
 
-##### 2. Import phonepe-intent-release as a module. 
+##### 2. In case integration with importing aar as a module please import below dependency also in your app build.gradle.
+```sh
+        compile 'phonepe.intentsdk.android.release:IntentSDK:0.1.3'
+``` 
 
-##### 3. Make sure that app has a module dependency on PhonePe. 
-
-##### 4. Call method checkForPaymentAvailability available in PhonePe to check if PhonePe payment is available or not on device.This method is called before showing PhonePe as a checkout option.
+##### 3. Call method checkForPaymentAvailability available in PhonePe to check if PhonePe payment is available or not on device.This method is called before showing PhonePe as a checkout option.
  
 **Sample**
 ```sh
