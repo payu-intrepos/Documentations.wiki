@@ -3,9 +3,6 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/1.-Getting-Started" class="wiki-page-link"> Getting Started</a></strong>
     </li>
     <li>
-      <strong><a href="/payu-intrepos/Documentations/wiki/2.-Merchant-Signup" class="wiki-page-link">Merchant Signup</a></strong>
-    </li>
-    <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/3.-Mobile-Integration" class="wiki-page-link">Mobile Integration</a></strong>
     </li>
     <li>
