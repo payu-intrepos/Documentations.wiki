@@ -1,8 +1,5 @@
 <ol class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
     <li>
-      <strong><a href="/payu-intrepos/Documentations/wiki" class="wiki-page-link">Home</a></strong>
-    </li>
-    <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/1.-Getting-Started" class="wiki-page-link"> Getting Started</a></strong>
     </li>
     <li>
