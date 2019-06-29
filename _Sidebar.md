@@ -36,6 +36,6 @@
       <strong><a href="/payu-intrepos/Documentations/wiki/FAQs" class="wiki-page-link">FAQs</a></strong>
     </li>
 <li>
-<strong><a href="/payu-intrepos/Documentations/wiki/Generic-Issues-Faced-During-Mobile-Integrations" class="wiki-page-link"> Generic Issues
+<strong><a href="/payu-intrepos/Documentations/wiki/Generic-Issues-Faced-During-Mobile-Integrations" class="wiki-page-link"> Common Issues
 </li>
   </ol>
