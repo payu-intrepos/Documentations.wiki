@@ -1,6 +1,6 @@
 # Overview
 
-This document describes the steps for technical integration process between merchant's app and PayU SDK for enabling online transactions. PayU supports multiple integration methods. Tutorials and reference documents for easy integration are provided in the links.  
+This wiki illustrates the features of PayU's mobile SDKs and the steps for technical integration between the merchant's app and PayU SDKs for enabling online transactions. 
 
 # PayU Payment Gateway
 PayU offers electronic payment services to merchant mobile clients/websites through its partnerships with various banks and payment instrument companies. Through PayU, the customers would be able to make electronic payments through a variety of modes which are mentioned below:
@@ -12,11 +12,12 @@ PayU offers electronic payment services to merchant mobile clients/websites thro
 * Wallets
 * UPI 
 * Google Pay
+* PhonePe
 
 
-PayU also offers an online interface (known as _PayU Dashboard_) where the merchant has access to various features like viewing all the transaction details, settlement reports, analytical reports, etc. Through this interface, the merchant can also execute actions like capturing, canceling and refunding the transactions. This online interface can be accessed through https://www.payu.in by using the username and password provided to you.
+PayU also offers an online interface (known as _PayU Dashboard_) where the merchants have access to various features like viewing all the transaction details, settlement reports, analytical reports, etc. Through this interface, the merchant can also execute actions like capturing, canceling and refunding the transactions. This online interface can be accessed through https://www.payu.in with the credentials that you receive after onboarding. 
 
-## Chiefly, PayU provides following SDK Kits for integration
+## Chiefly, PayU provides following SDKs for integration
 
 SDK UI 
 ------
