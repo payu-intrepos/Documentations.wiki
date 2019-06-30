@@ -1,9 +1,9 @@
 <ol class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
   <li>
-     <strong><a href="/payu-intrepos/Documentations/wiki/1.-Getting-Started" class="wiki-page-link"> Getting Started</a></strong>
+     <strong><a href="/payu-intrepos/Documentations/wiki/Mobile SDKs Overview" class="wiki-page-link"> Getting Started</a></strong>
   </li>
   <li>
-     <strong><a href="/payu-intrepos/Documentations/wiki/4.-Server-Side" class="wiki-page-link">Server Side</a></strong>
+     <strong><a href="/payu-intrepos/Documentations/wiki/Server-Side" class="wiki-page-link">Server Side</a></strong>
   </li>
   <li>
      <strong><a href="/payu-intrepos/Documentations/wiki/5.-Client-Side" class="wiki-page-link">Client Side</a></strong>
