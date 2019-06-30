@@ -2,9 +2,7 @@
     <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/1.-Getting-Started" class="wiki-page-link"> Getting Started</a></strong>
     </li>
-    <li>
-      <strong><a href="/payu-intrepos/Documentations/wiki/3.-Mobile-Integration" class="wiki-page-link">Mobile Integration</a></strong>
-    </li>
+
     <li>
       <strong><a href="/payu-intrepos/Documentations/wiki/4.-Server-Side" class="wiki-page-link">Server Side</a></strong>
     </li>
