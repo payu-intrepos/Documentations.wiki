@@ -13,7 +13,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/payu-intrepos/Documentations/906c5acea88d0c21950e5a4f67fb903137d796cb/Drag_and_Drop_PayU_SDKs.png" alt="Drag and Drop" width="600" height="350">
 
 
-#### Linking PayU SDKs to your project
+2. **Import PayU SDKs**
 
 * If importing inside a Swift project - Copy the import statements of the bridging header file of sample app to your bridging header file.
 
@@ -28,7 +28,9 @@
 `#import "PUUIPaymentOptionVC.h"`
 
 
-* Create `PayUModelPaymentParams` object and set its properties as per the data in your transaction 
+3. **Consume PayU's SDKs**
+
+Create `PayUModelPaymentParams` object and set its properties as per the data in your transaction 
 
 ```
         let paymentParams = PayUModelPaymentParams()
