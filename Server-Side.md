@@ -1,9 +1,5 @@
 # Server Side
 
-
-
-**IMPORTANT:** PayU Android SDK version3.0 is deprecated. We are no longer supporting it.
-
 ## Generate Hash
 * What is Hash?  
  Every transaction (payment or non-payment) needs a hash by the merchant before sending the transaction details to PayU. This is required for PayU to validate the authenticity of the transaction. This should be done on your server.  
@@ -17,13 +13,11 @@
 
           sha512(key|command|var1|salt) 
 
- > Note: Please refer the [web integration document](https://drive.google.com/file/d/0Bzp7lKDOPgKbQk5GbjV5c2NqMmc/view?usp=sharing) for more details  
+ > Note: Please refer the [web integration document](https://raw.githubusercontent.com/payu-intrepos/Documentations/b69a85d7144056af4480563c1c013b5f3b94d755/Integration-Document-Version-2.11.pdf) for more details  
 
- * Some pre-programmed scripts to generate hash.
-       
- * For latest Android PayU SDK Ver4+ and iOS PayU SDK v3.0 onwards
- * [JAVA Hash Generation Code](https://docs.google.com/document/d/18iaMVr5oq2bjuzTJvMvSpAyFrbQVLJegz5CdmdwBzIs/edit?usp=sharing)
- * [PHP Hash Generation Code](https://docs.google.com/document/d/1wby1TStudKuOtIRmUIc3ZqDVOg20mks8q5mT40i60qw/edit?usp=sharing)
+ * Some pre-programmed scripts to generate hash.     
+    * [JAVA Hash Generation Code](https://docs.google.com/document/d/18iaMVr5oq2bjuzTJvMvSpAyFrbQVLJegz5CdmdwBzIs/edit?usp=sharing)
+    * [PHP Hash Generation Code](https://docs.google.com/document/d/1wby1TStudKuOtIRmUIc3ZqDVOg20mks8q5mT40i60qw/edit?usp=sharing)
 
 ## Return Url - (SURL / FURL)  
 * Return URL is where PayU redirects the user after the transaction is completed. PayU sends the
