@@ -30,7 +30,7 @@
 
 3. **Consume PayU's SDKs**
 
-Create `PayUModelPaymentParams` object and set its properties as per the data in your transaction 
+    1. Create `PayUModelPaymentParams` object and set its properties as per the data in your transaction 
 
 ```
         let paymentParams = PayUModelPaymentParams()
@@ -51,3 +51,6 @@ Create `PayUModelPaymentParams` object and set its properties as per the data in
         paymentParams.furl = "https://payu.herokuapp.com/ios_failure"
         paymentParams.productInfo = "iPhoneXS" //Add information about the production for which transaction is being initiated
 ```
+
+    2. Create payment hashes. This is the most critical part of the integration. Here we create SHA of the payment parameters that we created in the first step.
+
