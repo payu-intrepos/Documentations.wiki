@@ -1,4 +1,3 @@
-# iOS - Non - Seamless Integration
 
 #### Non-Seamless integration helps you to use PayU's pre-built UI screens for collecting payment information from the user. It is the fastest and easiest way of integration. 
 
