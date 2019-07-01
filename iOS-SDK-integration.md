@@ -1,4 +1,3 @@
----
 ## **[Non-Seamless Integration (Using Our UIs)](#nonseamless)**
 
 ## **[Seamless Integration (Using your UIs)](#seamless)**
