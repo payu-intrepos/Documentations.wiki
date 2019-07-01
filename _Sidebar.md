@@ -1,6 +1,6 @@
 <ol class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
   <li>
-     <strong><a href="/payu-intrepos/Documentations/wiki/Mobile-SDKs-Overview" class="wiki-page-link">Mobile SDKs Overview</a></strong>
+     <strong><a href="/payu-intrepos/Documentations/wiki/Mobile-SDKs-Overview" class="wiki-page-link">SDKs Overview</a></strong>
   </li>
   <li>
      <strong><a href="/payu-intrepos/Documentations/wiki/Server-Side" class="wiki-page-link">Server Side</a></strong>
