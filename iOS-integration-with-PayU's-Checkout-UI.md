@@ -71,24 +71,25 @@
     4.  **Fetch available payment options and present Checkout UI**: To populate checkout with payment options, you need to know the currently available payment options for the user. You get these options from API `getPayUPaymentRelatedDetailForMobileSDK`. Use 'PayUWebServiceResponse' class to fetch available payment options.
 
     ```
+    weak var weakSelf = self
     let webserviceResposne = PayUWebServiceResponse()
         webserviceResposne.getPayUPaymentRelatedDetail(forMobileSDK: paymentParams) { (paymentRelatedDetails, errorMessage, extraParam) in
-            weakSelf?.activityIndicator.stopActivityIndicator()
-            if let error = errorMessage {
-                print("Error occured in fetching payment related details: \(error)")
-                return
-            } else {
+            if let wself = weakSelf {
+                if let error = errorMessage {
+                    print("Error occured in fetching payment related details: \(error)")
+                    return
+                } else {
 
-                // Show PayU's checkout UI
-                let checkoutStoryBoard = UIStoryboard.init(name: self.checkoutStoryboardID, bundle: nil)
-                let checkoutInitialVC = checkoutStoryBoard.instantiateViewController(withIdentifier: VC_IDENTIFIER_PAYMENT_OPTION) as! PUUIPaymentOptionVC
-                checkoutInitialVC.paymentParam = wself.paymentParams
-                if let spCount = wself.surepayCount.text {
-                    checkoutInitialVC.surePayCount = Int(spCount)!
+                    // Show PayU's checkout UI
+                    let checkoutStoryBoard = UIStoryboard.init(name: wself.checkoutStoryboardID, bundle: nil)
+                    let checkoutInitialVC = checkoutStoryBoard.instantiateViewController(withIdentifier: VC_IDENTIFIER_PAYMENT_OPTION) as! PUUIPaymentOptionVC
+                    checkoutInitialVC.paymentParam = wself.paymentParams
+                    if let spCount = wself.surepayCount.text {
+                        checkoutInitialVC.surePayCount = Int(spCount)!
+                    }
+                    checkoutInitialVC.paymentRelatedDetail = paymentRelatedDetails
+                    wself.navigationController?.pushViewController(checkoutInitialVC, animated: true)
                 }
-                checkoutInitialVC.paymentRelatedDetail = paymentRelatedDetails
-                wself.navigationController?.pushViewController(checkoutInitialVC, animated: true)
             }
-            
         }
     ```
