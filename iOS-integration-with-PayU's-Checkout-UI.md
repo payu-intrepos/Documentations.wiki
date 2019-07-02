@@ -54,7 +54,41 @@
     key=0MQaQP&email=email@example.com&amount=1&firstname=John&txnid=FjKI5W&user_credentials=0MQaQP:vipin.aggarwal&udf1=&udf2=&udf3=&udf4=&udf5=&productinfo=iPhoneXS
     ```
 
-    Note: For a minimum integration using PayU SDK, you need a payment hash and a hash for fetching available payment options. Hashes are strings that you need to set in a model object of type `PayUModelHashes`.Detailed changes required at server end can be found [here](https://github.com/payu-intrepos/Documentations/wiki/Server-Side)
+    Note: For a minimum integration using PayU SDK, you need a payment hash and a hash for fetching available payment options. Hashes are strings that you need to set in a model object of type `PayUModelHashes`.Detailed changes required at server end can be found [here](https://github.com/payu-intrepos/Documentations/wiki/Server-Side). For sample implementation at app side, please refer `generateHashFromServer` method from the [sample app](https://github.com/payu-intrepos/iOS-SDK-Sample-App/blob/master/Swift_SampleApp/SwiftSampleApp/PayU_SDK/SDKUI/Networking/PUSAHelperClass.m).
 
-    3. **Assign hashes in model**:
+    3. **Assign hashes in model**: Once you have received the hashes, assign relevant hashes to `PayUmodelHashes` object like below:
+    ```
+    let payUHashes = PayUModelHashes()
+    payUHashes.paymentHash = JsonResponseFromYourServer["payment_hash"]
+    payUHashes.paymentRelatedDetailsHash = JsonResponseFromYourServer["payment_related_details_for_mobile_sdk_hash"]
 
+    ```
+
+    Once you have created and filled an object `payUHashes` of type `PayUmodelHashes`, assign it in payment parameters.
+
+    `paymentParams.hashes = hashes  `
+
+    4.  **Fetch available payment options and present Checkout UI**: To populate checkout with payment options, you need to know the currently available payment options for the user. You get these options from API `getPayUPaymentRelatedDetailForMobileSDK`. Use 'PayUWebServiceResponse' class to fetch available payment options.
+
+    ```
+    let webserviceResposne = PayUWebServiceResponse()
+        webserviceResposne.getPayUPaymentRelatedDetail(forMobileSDK: paymentParams) { (paymentRelatedDetails, errorMessage, extraParam) in
+            weakSelf?.activityIndicator.stopActivityIndicator()
+            if let error = errorMessage {
+                print("Error occured in fetching payment related details: \(error)")
+                return
+            } else {
+
+                // Show PayU's checkout UI
+                let checkoutStoryBoard = UIStoryboard.init(name: self.checkoutStoryboardID, bundle: nil)
+                let checkoutInitialVC = checkoutStoryBoard.instantiateViewController(withIdentifier: VC_IDENTIFIER_PAYMENT_OPTION) as! PUUIPaymentOptionVC
+                checkoutInitialVC.paymentParam = wself.paymentParams
+                if let spCount = wself.surepayCount.text {
+                    checkoutInitialVC.surePayCount = Int(spCount)!
+                }
+                checkoutInitialVC.paymentRelatedDetail = paymentRelatedDetails
+                wself.navigationController?.pushViewController(checkoutInitialVC, animated: true)
+            }
+            
+        }
+    ```
