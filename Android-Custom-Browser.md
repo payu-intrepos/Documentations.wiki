@@ -1,7 +1,10 @@
 ### Welcome to the Android-Custom-Browser wiki!
 ***
 
-**Gradle:** compile 'com.payu.custombrowser:payu-custom-browser:7.3.1'
+**Gradle:** compile 'com.payu.custombrowser:payu-custom-browser:7.4.0'
+
+**Note:** From version 7.4.0 onwards it is mandatory to import UPI sdk dependency
+`'com.payu.upisdk:upisdk:1.0.0'` in case you want to make payments via any UPI option viz. : Intent, Collect, GPay, PhonePe ,SamsungPay
 
 **Download [latest Android CustomBrowser](https://github.com/payu-intrepos/Android-Custom-Browser/releases)**
 
