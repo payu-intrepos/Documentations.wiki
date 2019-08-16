@@ -24,7 +24,7 @@
      <strong><a href="/payu-intrepos/Documentations/wiki/PayU-GPay-SDK-Integration" class="wiki-page-link">Android GPay SDK Integration</a></strong>
   </li>
   <li>
-     <strong><a href="payu-intrepos/Documentations/wiki/iOS-integration-with-PayU's-Checkout-UI" class="wiki-page-link">iOS integration with PayU's Checkout UI</a></strong>
+     <strong><a href="payu-intrepos/Documentations/wiki/iOS-integration-with-PayU-Checkout-UI" class="wiki-page-link">iOS integration with PayUs Checkout UI</a></strong>
   </li>
 <li>
      <strong><a href="/payu-intrepos/Documentations/wiki/iOS-SDK-integration" class="wiki-page-link">iOS SDK integration</a></strong>
