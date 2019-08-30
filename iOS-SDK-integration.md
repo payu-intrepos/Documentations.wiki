@@ -38,7 +38,7 @@
 	    self.paymentParamForPassing.udf3 = @"u3";
 	    self.paymentParamForPassing.udf4 = @"u4";
 	    self.paymentParamForPassing.udf5 = @"u5";
-	    self.paymentParamForPassing.Environment = ENVIRONMENT_PRODUCTION;
+	    self.paymentParamForPassing.environment= ENVIRONMENT_PRODUCTION;
 	    self.paymentParamForPassing.offerKey = @"offertest@1411";
 
 * You don't need to set udf1-5 in case you are not using them
