@@ -63,14 +63,6 @@ For store user card feature you need to set userCredentials
         self.paymentParamForPassing.hashes.deleteUserCardHash = @"03e10e892005755f91061121036fb1b10f46202b4138d182f153c5de5c7fd44930ed94b32fac230e59bac1e4ca123aca3297e4b9d25024bf13237db9721fec1a";
         self.paymentParamForPassing.hashes.offerHash = @"1e99fdb59bd91c1a85624104c0fcfae34d7fcb850dd17a0b75e7efe49857d15fdefc47dd0d86ca34cbc3a8b580839aea6341a573e4e60dc1ddcf7ecc32bf9cae";
 
-
-* Environment can be set by
-
-   ENVIRONMENT_PRODUCTION is for Production and 
-   ENVIRONMENT_MOBILETEST is for MobileTest
-        
-	`self.paymentParamForPassing.Environment = ENVIRONMENT_PRODUCTION;`
-
 #### 2. Calling [Webservices](/payu-intrepos/Documentations/wiki/iOS-Webservices)
 
 #### 3. Generating URLRequest (and post parameters) for Payment
