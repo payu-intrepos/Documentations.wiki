@@ -1,7 +1,7 @@
 
 # Android Integration  
 
-**Gradle:** compile 'com.payu.india:payu-sdk:4.4.5'
+**Gradle:** compile 'com.payu.india:payu-sdk:4.4.8'
 
 **IMPORTANT:** PayU Android SDK version3.0 is deprecated.We are no longer supporting it.
 
