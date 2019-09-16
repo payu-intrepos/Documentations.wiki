@@ -61,7 +61,7 @@ Notes:
 
 **Sample**
 ```sh
-GPay.getInstance().makePayment(PayUGPayCallback callback, Activity activity, String postData);
+GPay.getInstance().makePayment(Activity activity, String postData, final PayUGPayCallback payUGPayCallback, String merchantKey, View loadingDialogView);
 ```
 
 ```sh 
@@ -69,6 +69,8 @@ Input:
         PayUGPayCallback : the class to provide callbacks
     	Activity : activity instance
         postData : PayU postdata
+        merchantKey : Your Merchant Key
+        loadingDialogView : ProgressDialog View
 ```
 
 ```sh
