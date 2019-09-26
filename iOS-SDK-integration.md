@@ -13,7 +13,7 @@
 * Now unzip Release-Universal,now drag and drop the content of unzipped file into Sample App
 
 ### 1. Initial Setup
-* To integrate with iOS SDK, download sdk version 3.9 from github using link : https://github.com/payu-intrepos/iOS-SDK/releases/tag/v3.9
+* To integrate with iOS SDK, download the latest SDK from Github using link : https://github.com/payu-intrepos/iOS-SDK/releases
 * Drag and drop the extracted content (two items - a folder and a static lib) into your project
 * To import our SDK just import `PayU_iOS_CoreSDK.h` file as below
 
