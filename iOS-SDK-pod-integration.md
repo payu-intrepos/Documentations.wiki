@@ -24,4 +24,4 @@
 * Now, go to your project folder and open `YourProjectName.xcworkspace`. 
 * Inside, Pods directory, you’ll find PayUIndia-PG-SDK
 
-* To integrate further, please follow from [Integration docs here](https://github.com/payu-intrepos/Documentations/wiki/iOS-SDK-integration).
+* To integrate further, please follow from [Integration docs here](https://github.com/payu-intrepos/Documentations/wiki/iOS-SDK-integration#seamless).
