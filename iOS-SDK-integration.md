@@ -1,8 +1,8 @@
 ## **[Non-Seamless Integration (Using Our UIs)](#nonseamless)**
 
-## **[Seamless Integration (Using your UIs)](#seamless)**
+## **[Seamless Integration of ObjC SDK (Using your UIs)](#seamless)**
 
-## [Seamless Integration in Swift (Using your UIs)](https://github.com/payu-intrepos/Documentations/wiki/New-Swift-SDK---Seamless) 
+## [Seamless Integration of Swift SDK (Using your UIs)](https://github.com/payu-intrepos/Documentations/wiki/New-Swift-SDK---Seamless) 
 
 # <a name = "seamless"></a>iOS - Seamless SDK: Using your UI
 
