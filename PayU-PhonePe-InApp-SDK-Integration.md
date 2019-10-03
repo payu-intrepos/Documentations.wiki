@@ -2,7 +2,7 @@
 ### Welcome to the PayU-PhonePe wiki!
 ***
 
-**Gradle:** compile 'com.payu.phonepe:phonepe-intent:1.2.0'
+**Gradle:** compile 'com.payu.phonepe:phonepe-intent:1.3.0'
 
 Add below url in root project build.gradle like below:
 ```sh
@@ -22,7 +22,7 @@ allprojects {
 
 ##### 2. In case integration with importing aar as a module please import below dependency also in your app build.gradle.
 ```sh
-        compile 'phonepe.intentsdk.android.release:IntentSDK:0.1.5'
+        compile 'phonepe.intentsdk.android.release:IntentSDK:0.1.5.2'
 ``` 
 
 ##### 3. Call method checkForPaymentAvailability available in PhonePe to check if PhonePe payment is available or not on device.This method is called before showing PhonePe as a checkout option.
@@ -55,7 +55,7 @@ Notes:
 
 **Sample**
 ```sh
-PhonePe.getInstance().makePayment(PayUPhonePeCallback callback, Activity activity, String postData);
+PhonePe.getInstance().makePayment(PayUPhonePeCallback callback, Activity activity, String postData,boolean isUserCacheEnabled, View customDialogView);
 ```
 
 ```sh 
@@ -63,6 +63,8 @@ Input:
         PayUPhonePeCallback : the class to provide callbacks
     	Activity : activity instance
         postData : PayU postdata
+        isUserCacheEnabled : To Enable/Disable User Cache
+        customDialogView : Provide your Custom Progress Dialog View(Optional)
 ```
 
 ```sh
