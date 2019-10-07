@@ -2,7 +2,7 @@
 ### Welcome to the PayU-PhonePe wiki!
 ***
 
-**Gradle:** compile 'com.payu.phonepe:phonepe-intent:1.3.0'
+**Gradle:** implementation 'com.payu.phonepe:phonepe-intent:1.3'
 
 Add below url in root project build.gradle like below:
 ```sh
