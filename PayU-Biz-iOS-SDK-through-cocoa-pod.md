@@ -22,6 +22,6 @@
         pod install
 
 * Now, go to your project folder and open `YourProjectName.xcworkspace`. 
-* Inside, Pods directory, you’ll find PayUIndia-PG-SDK
+* Inside, Pods directory, you’ll find PayU_coreSDK_Swift framework.
 
 * To integrate further, please follow from [Integration docs here](https://github.com/payu-intrepos/Documentations/wiki/New-Swift-SDK---Seamless).
