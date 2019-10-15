@@ -22,9 +22,7 @@
 
 ##### 3. Make sure that app has a module dependency on CustomBrowser. 
 
-##### 4. Grant following permission in AndroidManifest.xml file. 
-
-Not mandatory since version 7.3.0:
+##### 4. Grant following permission in AndroidManifest.xml file.(Mandatory)
 
     <uses-permission android:name="android.permission.RECEIVE_SMS" />
 
