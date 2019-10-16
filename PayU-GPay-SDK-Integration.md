@@ -1,5 +1,9 @@
 ------
 ### Welcome to the PayU-GPay wiki!
+
+**Onboarding Requirements**
+
+> To start transacting through Google Pay, please register yourself on Google Pay using the following [Google Onboarding](https://pay.google.com/about/business/in_console/), In this registration process please add the Merchant VPA Ids created by PayU for you. In the case of multiple VPAs, all of them need to be registered. For any queries regarding the same, drop an email to "mobile.integration@payu.in" and we will get back to you.
 ***
 
 This document aims to integrate Google Pay using PayU Google Pay SDK.
