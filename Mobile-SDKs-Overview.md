@@ -44,7 +44,7 @@ PayU's Custom browser is a feature-rich wrapper on top of native WebView that he
 1. ##### Auto OTP fill - Autofill OTP from SMS in Android and iOS, reduces overall transaction time and friction.
 
 <p align="center">
-  <img src ="https://media.giphy.com/media/kG16kdfY2N9oizUeTL/giphy.gif" />
+
 </p>
 
 2. #### SurePay - Prevents transaction from dropping due to network fluctuations. 
