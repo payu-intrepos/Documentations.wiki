@@ -28,7 +28,7 @@ NPCIs call it PULL flow: Requesting money
 
 **Gradle:** 
 
-`implementation 'com.payu.gpay:payu-gpay:1.0.0'`
+`implementation 'com.payu.gpay:payu-gpay:1.1.2'`
 
 #### Integration:  
 ---
