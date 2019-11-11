@@ -89,9 +89,9 @@ Notes:
 ##### 9. PayUPhonePeCallback
 List of the callback function provided by PayU PhonePe:
 
-1.  *onPaymentOptionFailure (String payuResponse)* - Calls when payment fails
+1.  *onPaymentOptionFailure (String payuResponse, String merchantResponse)* - Calls when payment fails
 
-2. *onPaymentOptionSuccess (String payuResponse)* - Calls when payment succeeds
+2. *onPaymentOptionSuccess (String payuResponse, String merchantResponse)* - Calls when payment succeeds
 
 3. *onPaymentOptionInitialisationFailure (int errorCode,String description)* - 
     Called for PhonePe initialisation failure where,
@@ -118,12 +118,14 @@ List of the callback function provided by PayU PhonePe:
 // Callback for PhonePe 
  PayUPhonePeCallback payUPhonePeCallback = new PayUPhonePeCallback() {
                 @Override
-                public void onPaymentOptionFailure (String payuResponse) {
+                 public void onPaymentOptionFailure(String payuResponse, String merchantResponse) {
+                    super.onPaymentOptionFailure(payuResponse, merchantResponse);
                     Intent intent = new Intent();
-                    intent.putExtra(getString(R.string.cb_payu_response), payuResponse);
+                    intent.putExtra("payu_response", payuResponse);
+                    intent.putExtra("result", merchantResponse);
                     setResult(Activity.RESULT_CANCELED, intent);
                     finish();
-                }
+                 }
 
                 @Override
                 public void onPaymentOptionInitialisationSuccess(boolean result) {
@@ -131,13 +133,15 @@ List of the callback function provided by PayU PhonePe:
                    // Merchants are advised to show PhonePe option on their UI after this callback is called.
                 }
 
-                @Override
-                public void onPaymentOptionSuccess(String payuResponse) {
-                    Intent intent = new Intent();
-                    intent.putExtra(getString(R.string.payu_response), payuResponse);
-                    setResult(Activity.RESULT_OK, intent);
-                    finish();
-                }
+               @Override
+               public void onPaymentOptionSuccess(String payuResponse, String merchantResponse) {
+                   super.onPaymentOptionSuccess(payuResponse, merchantResponse);
+                   Intent intent = new Intent();
+                   intent.putExtra("payu_response", payuResponse);
+                   intent.putExtra("result", merchantResponse);
+                   setResult(Activity.RESULT_OK, intent);
+                   finish();
+               }
 
                 @Override
                 public void onPaymentOptionInitialisationFailure (int errorCode, String description) {
