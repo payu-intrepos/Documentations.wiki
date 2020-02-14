@@ -66,7 +66,7 @@ For store user card feature you need to set userCredentials
 #### 2. Calling [Webservices](/payu-intrepos/Documentations/wiki/iOS-Webservices)
 
 #### 3. Generating URLRequest (and post parameters) for Payment
-To get request, create an object of class `PayUCreateRequest` as below. The callbacks give your URLRequest as well as post parameters (NSString format). You can use these post parameters to initialize [Custom Browser Instance](https://github.com/payu-intrepos/Documentations/wiki/9.-iOS-Custom-Browser#initiating-payment). 
+To get request, create an object of class `PayUCreateRequest` as below. The callbacks give your URLRequest as well as post parameters (NSString format). You can use these post parameters to initialize [Custom Browser Instance](https://github.com/payu-intrepos/Documentations/wiki/iOS-Custom-Browser#initiating-payment). 
 
     @property (nonatomic, strong) PayUCreateRequest *createRequest;
 
@@ -253,8 +253,8 @@ After setting the above parameters, you can get the request by using createReque
 
 # <a name = "nonseamless"></a>Non-Seamless iOS integration: Using SDK’s Inbuilt UI
 
-**Before proceeding further, make sure you have read** [this document](https://github.com/payu-intrepos/Documentations/wiki/5.-Client-Side)
-* To integrate with iOS SDK,download latest sample app from github using link : https://github.com/payu-intrepos/iOS-SDK-Sample-App/releases/tag/3.9
+**Before proceeding further, make sure you have read** [this document](https://github.com/payu-intrepos/Documentations/wiki/Client-Side)
+* To integrate with iOS SDK,download latest sample app from github using link : https://github.com/payu-intrepos/iOS-SDK-Sample-App/releases
 
 #### Prerequisites:
   1. Add `libz.tbd` libraries into your project (Project->Build Phases->Link Binary With Libraries)
@@ -352,7 +352,7 @@ After setting the above parameters, you can get the request by using createReque
 * Now PayUSDK is **integrated**.
 
 
-> Note: Please calculate all the hashes and assign tostrEmail <b>paymentOptionsVC.allHashDict</b>.Please refer [this document](https://drive.google.com/file/d/0B-ToBwKkXbZuNEdEREtlRnFBWHM/view?usp=sharing) and  [Server Side Document](https://github.com/payu-intrepos/Documentations/wiki/4.-Server-Side) for calculating hash.Hashes are provided to `“paymentOptionsVC.allHashDict”` in Key-Value Pair as below:
+> Note: Please calculate all the hashes and assign tostrEmail <b>paymentOptionsVC.allHashDict</b>.Please refer [Server Side Document](https://github.com/payu-intrepos/Documentations/wiki/Server-Side) for calculating hash.Hashes are provided to `“paymentOptionsVC.allHashDict”` in Key-Value Pair as below:
 
          e.g.:  
          {
