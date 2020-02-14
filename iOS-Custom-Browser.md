@@ -24,7 +24,9 @@ If above steps installs older version of the CB's pod. Use following steps to re
 3. Clean pods cache
     * Run: `pod cache clean --all`
 
-4. Now [install CB](https://github.com/payu-intrepos/Documentations/wiki/9.-iOS-Custom-Browser/_edit#using-cocoapods) again via cocoapods
+4. Add following line to Podfile: `'PayUIndia-Custom-Browser'`
+
+5. Run: `pod install`
 
 
 
@@ -44,7 +46,7 @@ Now that Custom Browser library is added to your project, you can go ahead and u
 
 You just need to pass few parameters to initialize PUCBWebVC controller which will initiate the payment process.
 
-* `postParam`: A string containing payment related information. For info on how to create it, please refer [SDK Wiki](https://github.com/payu-intrepos/Documentations/wiki/8.-iOS-SDK-integration)
+* `postParam`: A string containing payment related information. For info on how to create it, please refer [SDK Wiki](https://github.com/payu-intrepos/Documentations/wiki/iOS-SDK-integration#3-generating-urlrequest-and-post-parameters-for-payment)
 * `URL`: This is the first URL loaded in the webView. `postParam` will be posted here.  For example In case of PayU (production server), it will be `https://secure.payu.in/_payment`.
 * `merchantKey`: Key provided to you by PayU. This is required to provide tech support to merchants for live transactions. 
 
@@ -92,7 +94,7 @@ There are many features that are provided along with CB. To use them, you need t
     PUCBConfiguration *cbConfig = [PUCBConfiguration getSingletonInstance];                    
 ```
 
-In this object, you can let CB know which feature you would want to use. Please make sure to create configuration object before [creating PUCBWebVC object](https://github.com/payu-intrepos/Documentations/wiki/9.-iOS-Custom-Browser/_edit#initiating-payment)!
+In this object, you can let CB know which feature you would want to use. Please make sure to create configuration object before [creating PUCBWebVC object](https://github.com/payu-intrepos/Documentations/wiki/iOS-Custom-Browser#initiating-payment)!
 
 ### 1. Review Order (RO): (Available on v5.5+)
 With Review Order merchant can display an ongoing transaction’s information to the user on bank page.
@@ -149,7 +151,7 @@ Create an object of `PUCBReviewOrderConfig` as below.
 ### 2.  SurePay:
 Surepay prevents the transaction from failing in case of internet failures. 
 
-In cases when SurePay count is not set by merchant or it has been set as 0, [Magic-Retry](https://blog.payubiz.in/how-magic-retry-assures-transaction-success-even-in-disruptive-mobile-network-2/97/) will work (if MagicRetry flag is set to 'YES')
+In cases when SurePay count is not set by merchant or it has been set as 0, Magic-Retry will work (if MagicRetry flag is set to 'YES')
 
 Note: For SurePay to work, merchant needs to provide postParams and paymentURL to cbConfig object.
 
