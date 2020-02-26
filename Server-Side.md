@@ -31,8 +31,8 @@ data related to transactions while redirecting so that you can check the status 
  * [PHP](https://docs.google.com/document/d/1APRXEX1laF3WEhN5dbI1QwInK5yNjXUCR1pklog5c30/edit?usp=sharing)        
 
 * Sample code (For iOS):  
- * [JAVA(.jsp)](https://drive.google.com/file/d/1UEr30qyvWw0q7tWIeq7UD-ik6ONJNMEy/view?usp=sharing)
- * [PHP](https://drive.google.com/file/d/16wJ37s9zhtcyeEp6nl_1GxZsh8mPdwq5/view?usp=sharing)        
+ * [PHP (FURL)](https://github.com/payu-intrepos/Documentations/blob/master/docs/ios_furl.php)
+ * [PHP (SURL)](https://github.com/payu-intrepos/Documentations/blob/master/docs/ios_surl.php)        
 
 
 * Some links for reference (Notice the difference in scripts for Android and iOS)
