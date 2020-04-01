@@ -21,7 +21,7 @@
      <strong><a href="/payu-intrepos/Documentations/wiki/PayU-PhonePe-InApp-SDK-Integration" class="wiki-page-link">Android PhonePe Intent SDK integration</a></strong>
   </li>
   <li>
-     <strong><a href="https://payumobile.gitbook.io/sdk-integration/android/google-pay" class="wiki-page-link">Android GPay SDK Integration</a></strong>
+     <strong><a href="https://payumobile.gitbook.io/sdk-integration/android/google-pay" class="wiki-page-link">Android Google Pay™ SDK Integration</a></strong>
   </li>
   <li>
      <strong><a href="/payu-intrepos/Documentations/wiki/iOS-integration-with-PayU's-Checkout-UI" class="wiki-page-link">iOS integration with PayU Checkout UI</a></strong>
