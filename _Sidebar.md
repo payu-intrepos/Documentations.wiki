@@ -24,6 +24,12 @@
      <strong><a href="https://payumobile.gitbook.io/sdk-integration/android/google-pay" class="wiki-page-link">Android Google Pay™ SDK Integration</a></strong>
   </li>
   <li>
+     <strong><a href="https://payumobile.gitbook.io/sdk-integration/android/payucheckoutpro" class="wiki-page-link">Android PayU CheckoutPro SDK Integration</a></strong>
+  </li>
+  <li>
+     <strong><a href="https://payumobile.gitbook.io/sdk-integration/ios/payucheckoutpro_ios" class="wiki-page-link">IOS PayU CheckoutPro SDK Integration</a></strong>
+  </li>
+  <li>
      <strong><a href="/payu-intrepos/Documentations/wiki/iOS-integration-with-PayU's-Checkout-UI" class="wiki-page-link">iOS integration with PayU Checkout UI</a></strong>
   </li>
 <li>
